@@ -1,0 +1,42 @@
+
+STUDENT PERFORMANCE ANALYZER
+ONE-PAGE PROJECT REPORT
+
+1. PROJECT OVERVIEW
+This project analyzes student academic performance using Python,
+NumPy, Pandas, Matplotlib and basic statistical methods.
+
+Total Students: 500
+Total Departments: 5
+
+2. KEY FINDINGS
+
+1. Attendance vs Marks:
+The correlation between attendance and average marks is
+0.424.
+
+2. Best Performing Department:
+Mechanical department has the highest average marks
+of 61.83.
+
+3. Weakest Subject:
+Statistics has the lowest average marks
+of 55.50.
+
+4. Internet Access Effect:
+Students with internet access have an average of
+60.82 marks.
+Students without internet access have an average of
+57.23 marks.
+
+5. At-risk Students:
+There are 49 students identified as at-risk
+based on average marks below 40 or attendance below 65%.
+
+3. CONCLUSION
+The analysis helps identify academic performance patterns,
+department performance, weaker subjects and students who may
+need additional academic support.
+
+TOOLS USED
+Python, Jupyter Notebook, NumPy, Pandas, Matplotlib and Seaborn.

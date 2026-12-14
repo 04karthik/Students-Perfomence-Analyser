@@ -1,0 +1,16 @@
+{
+    "Total Students": 500,
+    "Total Departments": 5,
+    "Average Attendance": 79.39,
+    "Average Marks": 60.19,
+    "Best Department": "Mechanical",
+    "Weakest Subject": "Statistics",
+    "At-risk Students": 49,
+    "Grade Distribution": {
+        "D": 243,
+        "C": 166,
+        "B": 77,
+        "Fail": 8,
+        "A": 6
+    }
+}
